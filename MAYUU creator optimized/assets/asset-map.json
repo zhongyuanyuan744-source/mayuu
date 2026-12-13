@@ -1,0 +1,29 @@
+{
+  "sourceOfTruth": "../../assets/",
+  "approvedCharacterAssets": {
+    "default": "image-1素人uu.png",
+    "warmBalanced": {
+      "basic": "image-2黄种人匀称uu素衣版.png",
+      "styled": "image-5黄种人匀称uu装扮版.png"
+    },
+    "darkSoft": {
+      "basic": "image-3黑种人丰满uu素衣版.png",
+      "styled": "image-6黑种人丰满uu装扮版.png"
+    },
+    "lightElongated": {
+      "basic": "image-4白种人高瘦uu素衣版.png",
+      "styled": "image-7白种人高瘦uu装扮版.png"
+    }
+  },
+  "futureAssetSlots": {
+    "scan": [
+      "scan-intro-visual.png",
+      "scan-outline-guide.png",
+      "scan-privacy-mark.png"
+    ],
+    "uuVariants": [
+      "uu-variant-approved-01.png",
+      "uu-variant-approved-02.png"
+    ]
+  }
+}
