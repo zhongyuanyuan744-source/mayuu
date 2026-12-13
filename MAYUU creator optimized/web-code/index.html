@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MAYUU — explore another possible version of yourself." />
+    <title>Create Your UU — MAYUU</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="creator-app">
+      <header class="topbar">
+        <a class="brand-mark" href="../../brand website.html" aria-label="Return to MAYUU home">
+          <img src="../../assets/imageC-mayuulogo.png" alt="MAYUU" />
+        </a>
+        <div class="topbar-title">MAYUU</div>
+        <nav aria-label="MAYUU navigation">
+          <a href="../../create your uu.html">SHAPE GARDEN</a>
+          <a href="../../body stories.html">BODY STORIES</a>
+          <a href="../../contact us.html">CONTACT US</a>
+        </nav>
+      </header>
+
+      <section class="screen screen--scan is-active" data-screen="scan">
+        <div class="scan-copy">
+          <p class="eyebrow">START WITH YOURSELF</p>
+          <h1>SCAN YOUR<br /><em>BODY.</em></h1>
+          <p class="intro">Take a photo as a private starting point. Then explore different versions of UU at your own pace.</p>
+          <div class="scan-actions">
+            <button class="button button--primary" type="button" data-action="camera">OPEN CAMERA <span>↗</span></button>
+            <label class="button button--secondary">USE A PHOTO <input type="file" accept="image/*" data-photo-input /></label>
+            <button class="text-button" type="button" data-action="skip">SKIP TO EXPLORE</button>
+          </div>
+          <p class="privacy-note"><img src="../assets/scan-privacy-mark.svg" alt="" /> Your photo stays in this browser. Nothing is uploaded.</p>
+        </div>
+        <div class="scan-stage">
+          <div class="scan-orbit"></div>
+          <div class="scan-card">
+            <video data-camera autoplay playsinline muted hidden></video>
+            <canvas data-scan-canvas hidden></canvas>
+            <img class="scan-photo" data-scan-photo alt="Your photo preview" hidden />
+            <div class="scan-placeholder" data-scan-placeholder>
+              <img class="scan-guide" src="../assets/scan-outline-guide.svg" alt="Body scan framing guide" />
+              <span>YOUR OUTLINE<br />CAN CHANGE</span>
+            </div>
+            <div class="scan-status" data-scan-status aria-live="polite">READY WHEN YOU ARE</div>
+          </div>
+          <div class="scan-stage-actions">
+            <button class="button button--primary" type="button" data-action="capture" hidden>TAKE PHOTO <span>↗</span></button>
+            <button class="button button--secondary" type="button" data-action="retake" hidden>RETAKE PHOTO</button>
+            <button class="button button--primary" type="button" data-action="continue" hidden>CONTINUE TO YOUR UU <span>↗</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section id="creator-shell" class="screen screen--creator" data-screen="creator" aria-hidden="true">
+        <div class="creator-intro">
+          <p class="eyebrow">A BODY ACCEPTANCE CHARACTER SYSTEM</p>
+          <h2>EVERY BODY<br /><em>IS MAYUU.</em></h2>
+          <p>Explore another version of yourself.</p>
+        </div>
+        <figure class="personal-reference" data-personal-reference hidden>
+          <img data-personal-photo alt="Your private photo reference" />
+          <figcaption>YOUR PHOTO<br />A STARTING POINT</figcaption>
+        </figure>
+
+        <aside class="category-list category-list--left" aria-label="Body categories">
+          <button type="button" class="is-disabled" disabled><span>01</span><b>FACE</b><small>COMING SOON</small></button>
+          <button type="button" data-panel="skin"><span>02</span><b>SKIN</b><small>Surface / tone</small></button>
+          <button type="button" data-panel="body"><span>03</span><b>BODY</b><small>Form / presence</small></button>
+          <button type="button" data-panel="hair"><span>04</span><b>HAIR</b><small>Shape / rhythm</small></button>
+        </aside>
+
+        <div class="character-stage">
+          <div class="character-orbit"></div>
+          <div class="stage-ground" aria-hidden="true"></div>
+          <canvas class="character-model-canvas" data-character-model aria-label="MAYUU sculptural 3D preview"></canvas>
+          <img class="character-image" data-character-image src="../../assets/image-1素人uu.png" alt="Default UU" />
+          <p class="character-caption" data-character-caption>DEFAULT UU / OPEN POSSIBILITY</p>
+        </div>
+
+        <aside class="category-list category-list--right" aria-label="Expression categories">
+          <button type="button" data-panel="outfit"><span>05</span><b>OUTFIT</b><small>Express / version</small></button>
+          <button type="button" class="is-disabled" disabled><span>06</span><b>MAKEUP</b><small>COMING SOON</small></button>
+          <button type="button" class="is-disabled" disabled><span>07</span><b>DETAILS</b><small>COMING SOON</small></button>
+          <button type="button" class="is-disabled" disabled><span>08</span><b>ACCESSORIES</b><small>COMING SOON</small></button>
+        </aside>
+
+        <div class="quick-bar">
+          <span>PRESETS</span>
+          <button type="button" data-preset="default">00 DEFAULT</button>
+          <button type="button" data-preset="warmBalanced" data-outfit="styled">01 YOUR YESTERDAY</button>
+        </div>
+
+        <button class="button button--primary creator-continue" type="button" data-action="save">SAVE THIS VERSION <span>↗</span></button>
+        <div class="panel-backdrop" data-panel-close></div>
+        <section class="floating-panel" data-floating-panel aria-live="polite"></section>
+      </section>
+
+      <section class="confirmation" data-screen="confirmation" aria-hidden="true">
+        <div>
+          <p class="eyebrow">A VERSION OF YOU</p>
+          <h2>THIS IS<br /><em>YOUR MAYUU.</em></h2>
+          <p>Every body is a possible beginning.</p>
+          <small class="save-status" data-save-status></small>
+          <div class="confirmation-actions">
+            <button class="button button--primary" type="button" data-action="keychain">MAKE KEYCHAIN <span>↗</span></button>
+            <button class="button button--secondary" type="button" data-action="edit">EDIT AGAIN</button>
+          </div>
+        </div>
+        <img data-confirmation-image src="../../assets/image-1素人uu.png" alt="Your MAYUU" />
+      </section>
+
+      <section class="screen screen--keychain" data-screen="keychain" aria-hidden="true">
+        <div class="keychain-copy">
+          <p class="eyebrow">TAKE YOUR VERSION WITH YOU</p>
+          <h2>YOUR UU<br /><em>KEYCHAIN.</em></h2>
+          <p>The UU you saved can become something you keep close.</p>
+          <p class="keychain-note">Angel UU shows the acrylic finish. Your saved UU is previewed beside it.</p>
+          <div class="keychain-buttons">
+            <button class="button button--primary" type="button" data-action="confirm-keychain">SAVE KEYCHAIN IDEA <span>↗</span></button>
+            <button class="button button--secondary" type="button" data-action="back-to-uu">BACK TO YOUR UU</button>
+          </div>
+          <small class="save-status" data-keychain-status aria-live="polite"></small>
+        </div>
+        <div class="keychain-visuals">
+          <figure class="keychain-current">
+            <div class="keychain-ring" aria-hidden="true"></div>
+            <div class="keychain-acrylic"><img data-keychain-character src="../../assets/image-1素人uu.png" alt="Your selected UU keychain design preview" /></div>
+            <figcaption>YOUR SAVED UU / DESIGN PREVIEW</figcaption>
+          </figure>
+          <figure class="keychain-official">
+            <img src="../../assets/image7-基础天使uu钥匙扣透明素材.png" alt="Official Angel UU acrylic keychain sample" />
+            <figcaption>ANGEL UU / ACRYLIC SAMPLE</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <script src="../assets/vendor/three.min.js"></script>
+    <script src="../assets/vendor/GLTFLoader.js"></script>
+    <script src="model-data.js"></script>
+    <script src="script.js"></script>
+    <script src="viewer3d.js"></script>
+  </body>
+</html>
