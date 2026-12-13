@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4eee9" />
+    <title>Create Your UU</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="create your uu.css" />
+  </head>
+  <body>
+    <div class="atelier-app">
+      <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+      <section id="shape-garden" class="garden-home" aria-labelledby="garden-home-title">
+        <img class="garden-home-image" src="assets/imageE-Shape Garden 场景图.png" alt="The Shape Garden environment" />
+        <div class="garden-home-wash" aria-hidden="true"></div>
+        <div class="garden-home-nav">
+          <a class="garden-home-logo" href="brand website.html" aria-label="MAYUU home">
+            <img src="assets/imageC-mayuulogo.png" alt="MAYUU" />
+          </a>
+          <nav class="garden-home-links" aria-label="MAYUU navigation">
+            <a href="create your uu.html" aria-current="page">SHAPE GARDEN</a>
+            <a href="body stories.html">BODY STORIES</a>
+            <a href="contact us.html">CONTACT US</a>
+          </nav>
+        </div>
+        <div class="garden-home-content">
+          <p class="eyebrow">A NEW WORLD</p>
+          <h1 id="garden-home-title">THE<br /><em>SHAPE</em><br />GARDEN</h1>
+          <p class="garden-home-copy">A place where bodies are allowed to change.</p>
+          <p class="garden-home-subcopy">There is no final version of you.</p>
+          <a class="garden-home-enter" href="MAYUU%20creator%20optimized/web-code/index.html">CREATE YOUR UU <span>↗</span></a>
+        </div>
+        <div class="garden-home-stamp" aria-hidden="true">NO CORRECT<br />BODY</div>
+      </section>
+
+      <header class="topbar">
+        <div class="topbar-start">
+          <a class="creator-home-logo" href="brand website.html" aria-label="Return to MAYUU home">
+            <img src="assets/imageC-mayuulogo.png" alt="MAYUU" />
+          </a>
+          <button class="randomize-button" type="button" data-randomize>
+            <span class="randomize-dot"></span> RANDOMIZE <span class="randomize-arrow">↗</span>
+          </button>
+        </div>
+        <span class="wordmark" aria-label="MAYUU">MAYUU</span>
+        <nav class="topbar-nav" aria-label="MAYUU navigation">
+          <a href="create your uu.html">SHAPE GARDEN</a>
+          <a href="body stories.html">BODY STORIES</a>
+          <a href="contact us.html">CONTACT US</a>
+        </nav>
+      </header>
+
+      <main id="creator-shell" class="creator-shell" tabindex="-1">
+        <div class="intro-copy">
+          <p class="eyebrow">A BODY ACCEPTANCE CHARACTER SYSTEM</p>
+          <h1>EVERY BODY<br /><em>IS MAYUU</em></h1>
+        </div>
+
+        <div class="category-rail category-rail--left" aria-label="Character categories left">
+          <button class="category-button category-button--disabled" type="button" disabled><span class="category-index">01</span><strong>FACE</strong><small>COMING SOON</small></button>
+          <button class="category-button" type="button" data-panel-trigger="skin" aria-controls="skin-panel" aria-expanded="false"><span class="category-index">02</span><strong>SKIN</strong><small>Skin tone</small></button>
+          <button class="category-button" type="button" data-panel-trigger="body" aria-controls="body-panel" aria-expanded="false"><span class="category-index">03</span><strong>BODY</strong><small>Choose your form</small></button>
+          <button class="category-button" type="button" data-panel-trigger="hair" aria-controls="hair-panel" aria-expanded="false"><span class="category-index">04</span><strong>HAIR</strong><small>Find your rhythm</small></button>
+        </div>
+
+        <section class="character-stage" aria-label="MAYUU character preview">
+          <div class="stage-glow" aria-hidden="true"></div>
+          <div class="stage-orbit stage-orbit--outer" aria-hidden="true"></div>
+          <div class="stage-orbit stage-orbit--inner" aria-hidden="true"></div>
+          <div class="stage-spark stage-spark--one" aria-hidden="true"></div>
+          <div class="stage-spark stage-spark--two" aria-hidden="true"></div>
+          <img id="character-image" class="character-image" src="assets/image-1素人uu.png" alt="Default Base UU" />
+        </section>
+
+        <div class="category-rail category-rail--right" aria-label="Character categories right">
+          <button class="category-button" type="button" data-panel-trigger="outfit" aria-controls="outfit-panel" aria-expanded="false"><span class="category-index">05</span><strong>OUTFIT</strong><small>Express your version</small></button>
+          <button class="category-button category-button--disabled" type="button" disabled><span class="category-index">06</span><strong>MAKEUP</strong><small>COMING SOON</small></button>
+          <button class="category-button category-button--disabled" type="button" disabled><span class="category-index">07</span><strong>DETAILS</strong><small>COMING SOON</small></button>
+          <button class="category-button category-button--disabled" type="button" disabled><span class="category-index">08</span><strong>ACCESSORIES</strong><small>COMING SOON</small></button>
+        </div>
+
+        <aside id="skin-panel" class="edit-panel" data-panel="skin" aria-label="Skin tone panel" aria-hidden="true">
+          <div class="panel-heading"><div><span class="panel-index">02 / CATEGORY</span><h2>SKIN TONE</h2><p>Every tone belongs here.</p></div><button class="panel-close" type="button" data-close-panel aria-label="Close panel">×</button></div>
+          <div class="skin-options">
+            <button class="skin-option" type="button" data-identity="lightElongated"><span class="skin-swatch skin-swatch--light"></span><b>LIGHT</b><small>Porcelain / pale neutral</small></button>
+            <button class="skin-option" type="button" data-identity="warmBalanced"><span class="skin-swatch skin-swatch--warm"></span><b>WARM</b><small>Wheat / golden beige</small></button>
+            <button class="skin-option" type="button" data-identity="darkSoft"><span class="skin-swatch skin-swatch--deep"></span><b>DEEP</b><small>Rich / deep brown</small></button>
+          </div>
+          <p class="panel-footnote">Different tones. Same value.</p>
+        </aside>
+
+        <aside id="body-panel" class="edit-panel" data-panel="body" aria-label="Body shape panel" aria-hidden="true">
+          <div class="panel-heading"><div><span class="panel-index">03 / CATEGORY</span><h2>BODY SHAPE</h2><p>Choose your form.</p></div><button class="panel-close" type="button" data-close-panel aria-label="Close panel">×</button></div>
+          <div class="identity-options">
+            <button class="identity-option" type="button" data-identity="lightElongated"><span class="option-number">01</span><img src="assets/image-4白种人高瘦uu素衣版.png" alt="Elongated body preview" /><b>ELONGATED</b><small>Taller / longer limbs</small></button>
+            <button class="identity-option" type="button" data-identity="warmBalanced"><span class="option-number">02</span><img src="assets/image-2黄种人匀称uu素衣版.png" alt="Balanced body preview" /><b>BALANCED</b><small>Medium / balanced</small></button>
+            <button class="identity-option" type="button" data-identity="darkSoft"><span class="option-number">03</span><img src="assets/image-3黑种人丰满uu素衣版.png" alt="Soft body preview" /><b>SOFT</b><small>Fuller / rounder</small></button>
+          </div>
+          <p class="panel-footnote">No form is a before or after.</p>
+        </aside>
+
+        <aside id="hair-panel" class="edit-panel" data-panel="hair" aria-label="Hair panel" aria-hidden="true">
+          <div class="panel-heading"><div><span class="panel-index">04 / CATEGORY</span><h2>HAIR</h2><p>Find your rhythm.</p></div><button class="panel-close" type="button" data-close-panel aria-label="Close panel">×</button></div>
+          <div class="identity-options identity-options--hair">
+            <button class="identity-option" type="button" data-identity="lightElongated"><span class="option-number">01</span><img src="assets/image-4白种人高瘦uu素衣版.png" alt="Long soft hair preview" /><b>LONG SOFT</b><small>Light / flowing</small></button>
+            <button class="identity-option" type="button" data-identity="warmBalanced"><span class="option-number">02</span><img src="assets/image-2黄种人匀称uu素衣版.png" alt="Short bob hair preview" /><b>SHORT BOB</b><small>Dark / compact</small></button>
+            <button class="identity-option" type="button" data-identity="darkSoft"><span class="option-number">03</span><img src="assets/image-3黑种人丰满uu素衣版.png" alt="Volume curl hair preview" /><b>VOLUME CURL</b><small>Dark / generous</small></button>
+          </div>
+          <p class="panel-footnote">A hairstyle is part of your language.</p>
+        </aside>
+
+        <aside id="outfit-panel" class="edit-panel edit-panel--outfit" data-panel="outfit" aria-label="Outfit panel" aria-hidden="true">
+          <div class="panel-heading"><div><span class="panel-index">05 / CATEGORY</span><h2>OUTFIT</h2><p>Express your version.</p></div><button class="panel-close" type="button" data-close-panel aria-label="Close panel">×</button></div>
+          <div class="outfit-options">
+            <button class="outfit-option" type="button" data-outfit="basic"><img data-outfit-image="basic" src="assets/image-1素人uu.png" alt="Basic outfit preview" /><span><b>BASIC</b><small>Simple base clothing</small></span></button>
+            <button class="outfit-option" type="button" data-outfit="styled"><img data-outfit-image="styled" src="assets/image-1素人uu.png" alt="Styled outfit preview" /><span><b>STYLED</b><small>Designed MAYUU look</small></span></button>
+          </div>
+          <p class="panel-footnote">The body identity stays yours.</p>
+        </aside>
+
+        <aside id="scan-panel" class="feature-panel feature-panel--scan" data-feature-panel="scan" aria-label="Scan yourself panel" aria-hidden="true">
+          <div class="panel-heading"><div><span class="panel-index">PERSONAL STARTING POINT</span><h2>SCAN YOURSELF</h2><p>Take or upload a photo<br />to create a MAYUU starting point.</p></div><button class="panel-close" type="button" data-close-feature aria-label="Close scan panel">×</button></div>
+          <div class="scan-content" data-scan-choice>
+            <div class="scan-actions">
+              <button class="feature-modal-button" type="button" data-take-photo><span class="feature-icon feature-icon--camera" aria-hidden="true"></span>TAKE PHOTO</button>
+              <label class="feature-modal-button" for="scan-upload"><span class="feature-icon feature-icon--upload" aria-hidden="true"></span>UPLOAD PHOTO<input id="scan-upload" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" data-upload-photo /></label>
+            </div>
+            <p class="scan-note" data-scan-note>Camera preview available in supported environments.</p>
+          </div>
+          <div class="scan-camera" data-scan-camera hidden>
+            <video data-camera-video autoplay playsinline muted></video>
+            <button class="feature-modal-button feature-modal-button--solid" type="button" data-capture-photo>CAPTURE PHOTO <span>↗</span></button>
+          </div>
+          <div class="scan-preview" data-scan-preview-wrap hidden>
+            <img data-scan-preview alt="Your uploaded MAYUU starting point" />
+          </div>
+          <div class="scan-status" data-scan-status aria-live="polite" hidden>CREATING YOUR UU<span class="loading-dots">...</span></div>
+          <div class="scan-result" data-scan-result hidden>
+            <b>YOUR MAYUU STARTING POINT</b>
+            <p>Edit anything you want.</p>
+            <button class="feature-text-button" type="button" data-edit-after-scan>EDIT YOUR UU <span>↗</span></button>
+          </div>
+        </aside>
+
+        <aside id="keychain-panel" class="feature-panel feature-panel--keychain" data-feature-panel="keychain" aria-label="Make keychain panel" aria-hidden="true">
+          <div class="panel-heading"><div><span class="panel-index">PHYSICAL VERSION</span><h2>MAKE KEYCHAIN</h2><p>Turn your UU into something<br />you can take home.</p></div><button class="panel-close" type="button" data-close-feature aria-label="Close keychain panel">×</button></div>
+          <p class="keychain-title">YOUR UU KEYCHAIN</p>
+          <div class="keychain-preview">
+            <div class="keychain-ring" aria-hidden="true"></div>
+            <div class="keychain-acrylic"><img data-keychain-image src="assets/image7-基础天使uu钥匙扣透明素材.png" alt="Your UU keychain preview" /></div>
+          </div>
+          <div class="keychain-actions" data-keychain-actions>
+            <button class="feature-modal-button feature-modal-button--solid" type="button" data-confirm-keychain>CONFIRM KEYCHAIN <span>↗</span></button>
+            <button class="feature-text-button" type="button" data-back-from-keychain>BACK TO EDIT</button>
+          </div>
+          <div class="keychain-confirmation" data-keychain-confirmation hidden>
+            <b>YOUR UU IS READY.</b>
+            <p>TURN YOUR DIGITAL UU INTO A PERSONALIZED ACRYLIC KEYCHAIN.</p>
+            <small>Available at the MAYUU offline customization machine.</small>
+            <button class="feature-text-button" type="button" data-back-from-keychain>BACK TO EDIT</button>
+          </div>
+        </aside>
+
+        <nav class="preset-selector" aria-label="Quick character presets">
+          <span class="preset-label">PRESETS</span>
+          <button class="preset-button is-selected" type="button" data-quick-preset="default"><span>00</span><small>DEFAULT</small></button>
+          <button class="preset-button" type="button" data-quick-preset="warmBalanced" data-quick-outfit="styled"><span>01</span><small>YOUR YESTERDAY</small></button>
+        </nav>
+
+        <div class="atelier-feature-actions" aria-label="MAYUU features">
+          <button class="atelier-feature-button" type="button" data-scan-open><span class="feature-icon feature-icon--scan" aria-hidden="true"></span>SCAN YOURSELF</button>
+          <button class="atelier-feature-button atelier-feature-button--keychain" type="button" data-keychain-open><span class="feature-icon feature-icon--pearl" aria-hidden="true"></span>MAKE KEYCHAIN</button>
+        </div>
+
+        <button class="lets-go" type="button" data-complete>LET'S GO! <span>↗</span></button>
+        <div class="brand-signoff"><b>MAYUU</b><span>EVERY BODY IS MAYUU.</span></div>
+
+        <section class="confirmation" data-confirmation aria-hidden="true">
+          <p class="eyebrow">CHARACTER COMPLETE</p>
+          <h2>THIS IS<br /><em>YOUR MAYUU</em></h2>
+          <p>Every Body is MAYUU.</p>
+          <div class="confirmation-actions"><button class="edit-again" type="button" data-back-to-edit>EDIT AGAIN <span>↺</span></button><button class="continue-button" type="button" data-save-character>SAVE CHARACTER <span>↧</span></button></div>
+        </section>
+      </main>
+    </div>
+    <div class="toast" role="status" aria-live="polite" data-toast></div>
+    <script src="create your uu.js"></script>
+  </body>
+</html>

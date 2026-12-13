@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f1ec" />
+    <meta
+      name="description"
+      content="MAYUU Body Stories — a living archive of bodies, experiences and plural beauty."
+    />
+    <title>MAYUU — Body Stories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="body stories.css" />
+  </head>
+  <body>
+    <header class="site-nav" aria-label="MAYUU navigation">
+      <a class="nav-logo" href="brand website.html" aria-label="MAYUU home">
+        <img src="assets/imageC-mayuulogo.png" alt="MAYUU" />
+      </a>
+      <nav class="nav-links" aria-label="MAYUU sections">
+        <a class="nav-link" href="create your uu.html">SHAPE GARDEN</a>
+        <a class="nav-link is-active" href="body stories.html" aria-current="page">BODY STORIES</a>
+        <a class="nav-link" href="contact us.html">CONTACT US</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="stories-intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow">BODY STORIES</p>
+          <h1 id="page-title">BODY<br /><em>STORIES</em></h1>
+          <p class="intro-line">Different bodies.<br />Different stories.</p>
+        </div>
+        <figure class="hero-poster">
+          <img src="assets/image8-身材论坛首页海报.png" alt="Body Stories editorial poster: how much of your body is your body" />
+        </figure>
+        <div class="intro-orbit" aria-hidden="true"></div>
+      </section>
+
+      <section class="story-archive" aria-labelledby="archive-title">
+        <p class="archive-transition">SHARED BY THE MAYUU COMMUNITY.</p>
+        <div class="archive-heading">
+          <p class="eyebrow">THE ARCHIVE</p>
+          <h2 id="archive-title">Three voices,<br /><em>many ways of being.</em></h2>
+          <p>Personal notes from the Shape Garden community.</p>
+        </div>
+
+        <div class="story-grid">
+          <article class="story-card story-card--mia" data-story-card>
+            <figure class="story-image-wrap">
+              <img src="assets/image1-身材分享1.jpg" alt="A MAYUU community member sharing her body story" />
+            </figure>
+            <div class="story-copy">
+              <p class="story-alias">@mia</p>
+              <p class="story-quote">“My body doesn’t need to fit one definition.”</p>
+              <p class="story-detail" data-story-detail>I let mine stay full of contradictions.</p>
+              <div class="story-actions" aria-label="Actions for Mia's story">
+                <button type="button" data-action="love">LOVE</button>
+                <button type="button" data-action="reply">REPLY</button>
+                <button type="button" data-action="view">VIEW STORY</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card story-card--lena" data-story-card>
+            <figure class="story-image-wrap">
+              <img src="assets/image2-身材分享2.jpg" alt="A MAYUU community member sharing her body story" />
+            </figure>
+            <div class="story-copy">
+              <p class="story-alias">@lena</p>
+              <p class="story-quote">“I’m learning to see softness differently.”</p>
+              <p class="story-detail" data-story-detail>Softness can be a place to rest.</p>
+              <div class="story-actions" aria-label="Actions for Lena's story">
+                <button type="button" data-action="love">LOVE</button>
+                <button type="button" data-action="reply">REPLY</button>
+                <button type="button" data-action="view">VIEW STORY</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card story-card--ava" data-story-card>
+            <figure class="story-image-wrap">
+              <img src="assets/image3身材分享3.jpg" alt="A MAYUU community member sharing her body story" />
+            </figure>
+            <div class="story-copy">
+              <p class="story-alias">@ava</p>
+              <p class="story-quote">“Beauty changes when I stop comparing.”</p>
+              <p class="story-detail" data-story-detail>Small differences make a body feel like home.</p>
+              <div class="story-actions" aria-label="Actions for Ava's story">
+                <button type="button" data-action="love">LOVE</button>
+                <button type="button" data-action="reply">REPLY</button>
+                <button type="button" data-action="view">VIEW STORY</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="discussion" aria-labelledby="discussion-title">
+        <div class="discussion-copy">
+          <p class="eyebrow">OPEN DISCUSSION</p>
+          <h2 id="discussion-title">WHAT DO YOU SEE<br /><em>AS BEAUTIFUL?</em></h2>
+          <p>Beauty is plural. Add a thought to the archive.</p>
+        </div>
+        <div class="response-cloud" aria-label="Community responses">
+          <button type="button">SOFT STOMACH</button>
+          <button type="button">STRONG SHOULDERS</button>
+          <button type="button">THICK THIGHS</button>
+          <button type="button">SMALL CHEST</button>
+          <button type="button">STRETCH MARKS</button>
+          <button type="button">DIFFERENT PROPORTIONS</button>
+        </div>
+      </section>
+
+      <footer class="stories-footer">
+        <span>MAY + YOU + YOU</span>
+      </footer>
+    </main>
+
+    <div class="story-toast" role="status" aria-live="polite"></div>
+    <script src="body stories.js"></script>
+  </body>
+</html>
