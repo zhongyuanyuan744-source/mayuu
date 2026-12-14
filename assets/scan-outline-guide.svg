@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 420" role="img" aria-labelledby="title desc">
+  <title id="title">MAYUU body scan outline guide</title>
+  <desc id="desc">A soft abstract outline used as a non-judgmental camera framing guide.</desc>
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e7bec4" stop-opacity=".72" />
+      <stop offset="1" stop-color="#dbd2e3" stop-opacity=".8" />
+    </linearGradient>
+  </defs>
+  <path d="M120 28c-28 0-45 21-45 49 0 22 9 39 25 47-20 10-36 28-42 54l-16 77c-4 19 8 34 27 35l10 98c1 15 12 25 27 25h28c15 0 26-10 27-25l10-98c19-1 31-16 27-35l-16-77c-6-26-22-44-42-54 16-8 25-25 25-47 0-28-17-49-45-49Z" fill="url(#wash)" opacity=".72" />
+  <path d="M120 4v412M10 214h220" stroke="#b77a87" stroke-opacity=".24" stroke-dasharray="3 8" />
+  <circle cx="120" cy="214" r="103" fill="none" stroke="#b77a87" stroke-opacity=".18" />
+</svg>

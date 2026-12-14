@@ -10,7 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="create your uu.css" />
   </head>
-  <body>
+  <body class="garden-home-active">
     <div class="atelier-app">
       <canvas id="ambient-canvas" aria-hidden="true"></canvas>
 
@@ -32,11 +32,13 @@
           <h1 id="garden-home-title">THE<br /><em>SHAPE</em><br />GARDEN</h1>
           <p class="garden-home-copy">A place where bodies are allowed to change.</p>
           <p class="garden-home-subcopy">There is no final version of you.</p>
-          <a class="garden-home-enter" href="MAYUU%20creator%20optimized/web-code/index.html">CREATE YOUR UU <span>↗</span></a>
+          <a class="garden-home-enter" href="uu atelier.html">CREATE YOUR UU <span>↗</span></a>
         </div>
         <div class="garden-home-stamp" aria-hidden="true">NO CORRECT<br />BODY</div>
       </section>
 
+      <!-- Archived 2D editor. Keep its markup and image requests out of the garden. -->
+      <template id="legacy-creator">
       <header class="topbar">
         <div class="topbar-start">
           <a class="creator-home-logo" href="brand website.html" aria-label="Return to MAYUU home">
@@ -186,8 +188,9 @@
           <div class="confirmation-actions"><button class="edit-again" type="button" data-back-to-edit>EDIT AGAIN <span>↺</span></button><button class="continue-button" type="button" data-save-character>SAVE CHARACTER <span>↧</span></button></div>
         </section>
       </main>
+      </template>
     </div>
     <div class="toast" role="status" aria-live="polite" data-toast></div>
-    <script src="create your uu.js"></script>
+    <script src="create your uu.js?v=9"></script>
   </body>
 </html>

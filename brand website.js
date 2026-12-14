@@ -48,6 +48,8 @@ function windowResized() {
   resizeCanvas(windowWidth, windowHeight);
 }
 
+// Keep navigation and scene reveals working even if the decorative CDN script is blocked.
+document.addEventListener('DOMContentLoaded',initMAYUU);
 function initMAYUU() {
   if (document.body.dataset.mayuuReady === "true") return;
   document.body.dataset.mayuuReady = "true";

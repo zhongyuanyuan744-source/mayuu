@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MAYUU — explore another possible version of yourself." />
+    <title>Create Your UU — MAYUU</title>
+    <link rel="stylesheet" href="uu atelier.css?v=9" />
+  </head>
+  <body>
+    <main class="creator-app">
+      <header class="topbar">
+        <a class="brand-mark" href="brand website.html" aria-label="Return to MAYUU home">
+          <img src="assets/imageC-mayuulogo.png" alt="MAYUU" />
+        </a>
+        <div class="topbar-title">MAYUU</div>
+        <nav aria-label="MAYUU navigation">
+          <a href="create your uu.html">SHAPE GARDEN</a>
+          <a href="body stories.html">BODY STORIES</a>
+          <a href="contact us.html">CONTACT US</a>
+        </nav>
+      </header>
+
+      <section class="screen screen--scan is-active" data-screen="scan">
+        <div class="scan-copy">
+          <p class="eyebrow">START WITH YOURSELF</p>
+          <h1>SCAN YOUR<br /><em>BODY.</em></h1>
+          <p class="intro">Take a photo as a private starting point. Then explore different versions of UU at your own pace.</p>
+          <div class="scan-actions">
+            <button class="button button--primary" type="button" data-action="camera">OPEN CAMERA <span>↗</span></button>
+            <label class="button button--secondary">USE A PHOTO <input type="file" accept="image/*" data-photo-input /></label>
+            <button class="text-button" type="button" data-action="skip">SKIP TO EXPLORE</button>
+          </div>
+          <p class="privacy-note"><img src="assets/scan-privacy-mark.svg" alt="" /> Your photo stays in this browser. Nothing is uploaded.</p>
+        </div>
+        <div class="scan-stage">
+          <div class="scan-orbit"></div>
+          <div class="scan-card">
+            <video data-camera autoplay playsinline muted hidden></video>
+            <canvas data-scan-canvas hidden></canvas>
+            <img class="scan-photo" data-scan-photo alt="Your photo preview" hidden />
+            <div class="scan-placeholder" data-scan-placeholder>
+              <img class="scan-guide" src="assets/scan-outline-guide.svg" alt="Body scan framing guide" />
+              <span>YOUR OUTLINE<br />CAN CHANGE</span>
+            </div>
+            <div class="scan-status" data-scan-status aria-live="polite">READY WHEN YOU ARE</div>
+          </div>
+          <div class="scan-stage-actions">
+            <button class="button button--primary" type="button" data-action="capture" hidden>TAKE PHOTO <span>↗</span></button>
+            <button class="button button--secondary" type="button" data-action="retake" hidden>RETAKE PHOTO</button>
+            <button class="button button--primary" type="button" data-action="continue" hidden>CONTINUE TO YOUR UU <span>↗</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section id="creator-shell" class="screen screen--creator" data-screen="creator" aria-hidden="true">
+        <aside class="atelier-tools">
+          <div class="creator-intro"><h2>EVERY BODY<br /><em>IS MAYUU.</em></h2></div>
+          <nav class="category-list" aria-label="Customize UU">
+            <button data-panel="body" aria-controls="choices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2c0 2-4 2-4 5l2 1c3 6-4 7-1 14h14c3-7-4-8-1-14l2-1c0-3-4-3-4-5M8 2q4 8 8 0"/></svg><b>BODY</b><small></small></button>
+            <button data-panel="height" aria-controls="choices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12M6 21h12M12 6v12M9 9l3-3 3 3M9 15l3 3 3-3"/></svg><b>HEIGHT</b><small></small></button>
+            <button data-panel="face" aria-controls="choices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8C4 1 20 1 20 8v4c0 10-8 11-8 11s-8-1-8-11zM6 12q2 2 4 0M14 12q2 2 4 0M11 17h2"/></svg><b>FACE</b><small></small></button>
+            <button data-panel="skin" aria-controls="choices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C10 6 5 10 5 15a7 7 0 0 0 14 0C19 10 14 6 12 2ZM8.5 15q0 3 3 3.5"/></svg><b>SKIN</b><small></small></button>
+            <button data-panel="hair" aria-controls="choices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20c4-5-3-17 9-17s5 12 9 17M6 20c4-5-1-8 6-13 0 5 7 7 5 13M10 21q3-4 2-7"/></svg><b>HAIR</b><small></small></button>
+            <button data-panel="outfit" aria-controls="choices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6a2 2 0 1 1 3 1.7Q12 8 12 10L2 16q-1 2 1 2h18q2 0 1-2L12 10"/></svg><b>OUTFIT</b><small></small></button>
+          </nav>
+        </aside>
+        <figure class="personal-reference" data-personal-reference hidden>
+          <img data-personal-photo alt="Your private photo reference" />
+          <figcaption>YOUR PHOTO</figcaption>
+        </figure>
+
+        <div class="editor-view">
+          <div class="character-stage">
+            <div class="character-orbit"></div>
+            <div class="stage-ground" aria-hidden="true"></div>
+            <canvas class="character-model-canvas" data-character-model aria-label="UU 3D model. Drag to rotate."></canvas>
+            <img class="character-image" data-character-image src="assets/image-1素人uu.png" alt="Default UU" hidden />
+            <small data-uu-loading role="status">Loading UU…</small>
+            <div class="turn" hidden>
+              <span class="turn-hint">360°</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16c-9-1-10-9 4-9s13 8 2 9m3-3-3 3 3 3"/></svg>
+              <input type="range" min="-180" max="180" value="0" aria-label="Rotate UU 360 degrees" />
+              <button type="button" data-front aria-label="Return to front">Front</button>
+            </div>
+            <button data-retry hidden>Retry 3D</button><small class="fallback-note" hidden>3D unavailable · Original artwork</small>
+          </div>
+        </div>
+
+        <section class="floating-panel" id="choices" data-floating-panel aria-labelledby="panel-title">
+          <div class="panel-head">
+            <h3 id="panel-title"></h3>
+            <button type="button" data-panel-close aria-label="Close panel">×</button>
+          </div>
+          <div class="panel-options"></div>
+          <div class="fine-controls"></div>
+          <p class="panel-context"></p>
+          <button class="button button--primary" data-next></button>
+        </section>
+
+        <div class="atelier-shortcuts">
+          <button class="studio-link" data-action="studio"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></svg> PHOTO STUDIO</button>
+          <div class="quick-bar">
+          <span>PRESETS</span>
+          <button type="button" data-restore hidden>SAVED UU</button>
+          <button type="button" data-preset="default">00 DEFAULT</button>
+          <button type="button" data-preset="warmBalanced" data-outfit="styled">01 YOUR YESTERDAY</button>
+        </div>
+        </div>
+        <button class="button button--primary creator-continue" data-action="preview">PREVIEW UU <span>↗</span></button>
+      </section>
+
+      <section class="screen confirmation" data-screen="confirmation" aria-hidden="true">
+        <div class="preview-copy">
+          <p class="eyebrow">A VERSION OF YOU</p>
+          <h2>THIS IS<br /><em>YOUR MAYUU.</em></h2>
+          <p class="preview-selection" data-selection></p>
+        </div>
+        <div class="preview-view"></div>
+        <div class="confirmation-actions">
+          <button class="button button--secondary" data-action="studio">PHOTO STUDIO <span>↗</span></button>
+          <button class="button button--secondary" data-action="edit"><span>←</span> EDIT AGAIN</button>
+          <button class="button button--primary" data-action="save">SAVE THIS VERSION <span>↧</span></button>
+          <button class="text-button" data-action="keychain">MAKE KEYCHAIN ↗</button>
+          <small class="save-status" role="status" data-save-status></small>
+        </div>
+      </section>
+
+      <section class="screen screen--studio" data-screen="studio" aria-hidden="true">
+        <div class="studio-title"><p class="eyebrow">MAYUU</p><h2>Photo<br><em>Studio</em></h2>
+          <button class="text-button" data-action="leave-studio">← BACK TO UU</button>
+        </div>
+        <div class="photo-frame"><div class="studio-view"></div><div class="guides" hidden></div></div>
+        <section class="studio-controls">
+          <h3>Camera</h3>
+          <div class="scene-lights" role="group" aria-label="Lighting">
+            <button data-light="opal" aria-pressed="true">Opal</button><button data-light="rose" aria-pressed="false">Rose</button><button data-light="dusk" aria-pressed="false">Dusk</button>
+          </div>
+          <div data-camera-options></div>
+          <div class="studio-tools"><button data-grid aria-pressed="false">Grid</button><button data-camera-reset>Reset camera</button></div>
+          <button class="button button--primary" data-shoot>TAKE PHOTO <span>↓</span></button>
+          <small class="save-status" role="status" data-photo-message></small>
+        </section>
+      </section>
+      <section class="screen screen--keychain" data-screen="keychain" aria-hidden="true">
+        <div class="keychain-copy">
+          <p class="eyebrow">ACRYLIC KEYCHAIN</p>
+          <h2>YOUR UU<br /><em>KEYCHAIN.</em></h2>
+          <p>Check your design, then try the MAYUU machine in store.</p>
+          <div class="keychain-buttons">
+            <button class="button button--primary" type="button" data-action="confirm-keychain">IN-STORE PICKUP <span>↗</span></button>
+            <button class="button button--secondary" type="button" data-action="back-to-uu">BACK TO YOUR UU</button>
+          </div>
+        </div>
+        <div class="keychain-visuals">
+          <figure class="keychain-current">
+            <div class="keychain-ring" aria-hidden="true"></div>
+            <div class="keychain-acrylic"><img data-keychain-character src="assets/image-1素人uu.png" alt="Your selected UU keychain design preview" /></div>
+            <figcaption>
+              <button class="text-button" type="button" data-action="save-design">↓ SAVE DESIGN</button>
+              <small class="save-status" data-design-status role="status"></small>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="screen screen--pickup" data-screen="pickup" aria-hidden="true" aria-labelledby="pickup-title">
+        <div class="pickup-intro">
+          <p class="eyebrow">MAYUU &nbsp; / &nbsp; SHENZHEN, CHINA</p>
+          <h2 id="pickup-title"><span>IN-STORE</span><br /><em>PICKUP.</em></h2>
+          <p class="pickup-guide" role="status" data-pickup-guide></p>
+        </div>
+        <div class="pickup-art">
+          <div class="machine">
+            <img class="machine-body" src="assets/image4-贩卖机白底素材.png" width="1122" height="1402" alt="MAYUU customization machine with a pickup tray below the display" />
+            <button type="button" class="machine-screen" aria-label="Confirm your UU on the machine">
+              <img data-print-copy alt="" />
+              <span data-display-label></span>
+            </button>
+            <div class="machine-samples" aria-hidden="true">
+              <img src="assets/UU-look-denim.png?v=8" alt="" />
+              <img src="assets/UU-look-city.png?v=8" alt="" />
+              <img src="assets/UU-look-cloud.png?v=8" alt="" />
+              <img src="assets/UU-look-satin.png?v=8" alt="" />
+              <img src="assets/UU-look-noir.png?v=8" alt="" />
+              <img src="assets/UU-look-wrap.png?v=8" alt="" />
+            </div>
+            <button type="button" class="machine-tray" aria-label="Collect your UU keychain from the tray" disabled>
+              <span class="machine-charm"><img data-print-copy alt="" /></span>
+            </button>
+          </div>
+          <figure class="keychain-current collected-charm" hidden>
+            <div class="keychain-ring" aria-hidden="true"></div>
+            <div class="keychain-acrylic"><img data-print-copy alt="Your finished UU acrylic keychain" /></div>
+          </figure>
+        </div>
+        <div class="pickup-actions">
+          <div class="keychain-buttons">
+            <button class="button button--primary" type="button" data-action="use-machine"></button>
+            <button class="text-button" type="button" data-action="back-to-design">← BACK TO DESIGN</button>
+          </div>
+          <small class="pickup-note">In-store demo · No order placed</small>
+          <small class="save-status" data-keychain-status role="status"></small>
+        </div>
+      </section>
+    </main>
+    <script src="three.min.js"></script>
+    <script src="GLTFLoader.js"></script>
+
+
+    <script src="uu models.js"></script>
+    <script src="uu hair.js?v=8"></script>
+    <script src="assets/UU-surface.js?v=5"></script>
+    <script src="uu wardrobe.js?v=5"></script>
+    <script src="uu viewer.js?v=9"></script>
+    <script src="uu atelier.js?v=9"></script>
+  </body>
+</html>

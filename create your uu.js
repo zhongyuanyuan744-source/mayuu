@@ -1,3 +1,7 @@
+// Legacy editor links share the same atelier and selection state.
+if (location.hash === "#creator-shell") {
+  location.replace("uu atelier.html" + location.search + location.hash);
+}
 /* MAYUU character creator.
  * The seven supplied PNGs are the only character assets used by the UI.
  * Identity properties are stored separately so future assets can become combinable.
@@ -70,7 +74,12 @@ const validRandomStates = [
   { identity: "lightElongated", outfit: "styled" },
 ];
 
-document.addEventListener("DOMContentLoaded", bootMAYUU);
+// The garden has its own page. Only the active editor should load character assets.
+document.addEventListener("DOMContentLoaded", () => {
+  if (location.hash === "#creator-shell") return;
+  if (document.querySelector("#creator-shell")) bootMAYUU();
+  else startAmbientSketch();
+});
 
 async function bootMAYUU() {
   bindPanelTriggers();
